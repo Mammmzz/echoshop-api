@@ -146,7 +146,7 @@ EXIT;
 
 ```bash
 # Clone repository
-git clone https://github.com/Mammmz/echoshop-api.git
+git clone https://github.com/Mammmzz/echoshop-api.git
 cd echoshop-api
 
 # Set permissions
